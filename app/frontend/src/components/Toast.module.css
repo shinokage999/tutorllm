@@ -1,0 +1,21 @@
+.toast {
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border-hi);
+  border-radius: var(--radius-sm);
+  padding: 11px 16px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  z-index: 999;
+  animation: fadeUp 0.25s ease;
+  max-width: 320px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+.icon { font-size: 14px; font-weight: 600; }
+.success .icon { color: var(--green); }
+.error   .icon { color: var(--red); }
