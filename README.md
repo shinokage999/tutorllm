@@ -113,6 +113,3 @@ LLM_MODEL=llama3
 
 ---
 
-## License
-
-MIT
